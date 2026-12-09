@@ -1,20 +1,20 @@
 {
-  "name": "remotezip2",
-  "package": "remotezip2",
-  "version": "1.0.0",
-  "title": "مكتبة remotezip2 — مكتبة remotezip2 للغة APL للغة APL",
-  "description": "مكتبة remotezip2 للغة APL. كلمات عربية للغة APL تلف حزمة remotezip2.",
-  "entry": "remotezip2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "remotezip2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "remotezip2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-remotezip2"
+ "name": "remotezip2",
+ "package": "remotezip2",
+ "version": "1.0.0",
+ "title": "مكتبة remotezip2 للغة APL",
+ "description": "مكتبة remotezip2 للغة APL. كلمات عربية للغة APL تلف حزمة remotezip2.",
+ "entry": "remotezip2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "remotezip2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "remotezip2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-remotezip2"
 }
