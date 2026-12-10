@@ -3,7 +3,7 @@
  "package": "remotezip2",
  "version": "1.0.0",
  "title": "مكتبة remotezip2 للغة APL",
- "description": "مكتبة remotezip2 للغة APL. كلمات عربية للغة APL تلف حزمة remotezip2.",
+ "description": "قراءة أرشيفات zip المستضافة دون تنزيلها بأسماء عربية: المقاطع والتحميل الجزئي.",
  "entry": "remotezip2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
